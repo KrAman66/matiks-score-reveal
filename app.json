@@ -1,30 +1,26 @@
 {
   "expo": {
-    "name": "matiks-score-reveal",
+    "name": "Matiks Score Reveal",
     "slug": "matiks-score-reveal",
     "version": "1.0.0",
+    "scheme": "matiks",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "userInterfaceStyle": "dark",
     "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "ios": {
-      "supportsTablet": true
+      "backgroundColor": "#0A0A14"
     },
     "android": {
+      "package": "com.matiks.scorereveal",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+        "backgroundColor": "#0A0A14"
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "ios": {
+      "bundleIdentifier": "com.matiks.scorereveal",
+      "supportsTablet": false
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
